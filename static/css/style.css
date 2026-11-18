@@ -1,0 +1,235 @@
+/* =========================
+   GLOBAL
+========================= */
+
+body {
+    background: #081225;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* =========================
+   HOME PAGE
+========================= */
+
+.hero {
+    text-align: center;
+    padding-top: 70px;
+}
+
+h1 {
+    font-size: 56px;
+    color: #60a5fa;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: #94a3b8;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.tagline {
+    color: #cbd5e1;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   SEARCH BAR
+========================= */
+
+input {
+    width: 600px;
+    max-width: 80%;
+
+    padding: 15px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #1e293b;
+    color: white;
+
+    margin-top: 20px;
+}
+
+input:focus {
+    outline: 1px solid #60a5fa;
+}
+
+/* =========================
+   MAIN CARDS
+========================= */
+
+.main-actions {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 25px;
+
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.action-card {
+
+    width: 700px;
+    max-width: 85%;
+
+    padding: 35px;
+
+    background: #111827;
+
+    border: 1px solid #1f2937;
+    border-radius: 16px;
+
+    text-align: center;
+
+    transition: all 0.25s ease;
+}
+
+.action-card:hover {
+
+    background: #162238;
+
+    border-color: #60a5fa;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 0 20px rgba(96, 165, 250, 0.12);
+}
+
+.action-card h2 {
+
+    margin: 0 0 12px 0;
+
+    color: #60a5fa;
+
+    font-size: 2rem;
+}
+
+.card-description {
+
+    margin: 0;
+
+    color: #94a3b8;
+
+    font-style: italic;
+
+    font-size: 0.95rem;
+}
+
+/* =========================
+   POLICIES PAGE
+========================= */
+
+.policies-container {
+
+    width: 90%;
+    max-width: 1000px;
+
+    margin: 60px auto;
+}
+
+.policy-block {
+
+    margin-bottom: 50px;
+
+    padding-bottom: 30px;
+
+    border-bottom: 1px solid #1e293b;
+}
+
+.policy-title {
+
+    display: block;
+
+    color: #60a5fa;
+
+    font-size: 1.5rem;
+    font-weight: 600;
+
+    margin-bottom: 15px;
+}
+
+.policy-links {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-left: 15px;
+}
+
+.policy-links a {
+
+    color: #cbd5e1;
+
+    font-size: 0.95rem;
+
+    transition: all 0.2s ease;
+}
+
+.policy-links a:hover {
+
+    color: white;
+
+    padding-left: 6px;
+}
+
+/* =========================
+   BACK BUTTON
+========================= */
+
+.back-link {
+
+    display: inline-block;
+
+    margin-top: 15px;
+
+    color: #60a5fa;
+
+    transition: 0.2s;
+}
+
+.back-link:hover {
+
+    color: #93c5fd;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 40px;
+    }
+
+    .action-card {
+        width: 90%;
+    }
+
+    input {
+        width: 85%;
+    }
+
+    .policy-title {
+        font-size: 1.25rem;
+    }
+}
