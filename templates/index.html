@@ -12,7 +12,7 @@
 
     <div class="hero">
 
-        <h1>🚀 Policy Companion</h1>
+        <h1>Policy Companion</h1>
 
         <h2>Operational Intelligence Workspace</h2>
 
@@ -28,6 +28,8 @@
             type="text"
             placeholder="🔍 Search policies, guidance, calibrations or updates..."
         >
+
+        <div id="search-results" class="search-results"></div>
 
     </div>
 
@@ -54,6 +56,116 @@
         </a>
 
     </section>
+
+<script>
+
+const searchData = [
+
+    // ADULT
+    { name: "Adult KB", url: "/adult_kb" },
+    { name: "Adult QA Contact", url: "/adult_qa_contact" },
+    { name: "Adult Urgent Guidance", url: "/adult_urgent_guidance" },
+    { name: "Adult Calibrations", url: "/adult_calibrations" },
+    { name: "Adult Updates", url: "/adult_updates" },
+
+    // CHILD SAFETY
+    { name: "Child Safety KB", url: "/child_safety_kb" },
+    { name: "Child Safety QA Contact", url: "/child_safety_qa_contact" },
+    { name: "Child Safety Urgent Guidance", url: "/child_safety_urgent_guidance" },
+    { name: "Child Safety Calibrations", url: "/child_safety_calibrations" },
+    { name: "Child Safety Updates", url: "/child_safety_updates" },
+
+    // CIRCUMVENTION
+    { name: "Circumvention KB", url: "/circumvention_kb" },
+    { name: "Circumvention QA Contact", url: "/circumvention_qa_contact" },
+    { name: "Circumvention Urgent Guidance", url: "/circumvention_urgent_guidance" },
+    { name: "Circumvention Calibrations", url: "/circumvention_calibrations" },
+    { name: "Circumvention Updates", url: "/circumvention_updates" },
+
+    // CONTENT MISINFORMATION
+    { name: "Content Misinformation KB", url: "/content-misinformation-kb" },
+    { name: "Content Misinformation QA Contact", url: "/content-misinformation-qa-contact" },
+    { name: "Content Misinformation Urgent Guidance", url: "/content-misinformation-urgent-guidance" },
+    { name: "Content Misinformation Calibrations", url: "/content-misinformation-calibrations" },
+    { name: "Content Misinformation Updates", url: "/content-misinformation-updates" },
+
+    // GENERAL MISINFORMATION
+    { name: "General Misinformation KB", url: "/general-misinformation-kb" },
+    { name: "General Misinformation QA Contact", url: "/general-misinformation-qa-contact" },
+    { name: "General Misinformation Urgent Guidance", url: "/general-misinformation-urgent-guidance" },
+    { name: "General Misinformation Calibrations", url: "/general-misinformation-calibrations" },
+    { name: "General Misinformation Updates", url: "/general-misinformation-updates" },
+
+    // GRAPHIC VIOLENCE
+    { name: "Graphic Violence KB", url: "/graphic_violence_kb" },
+    { name: "Graphic Violence QA Contact", url: "/graphic_violence_qa_contact" },
+    { name: "Graphic Violence Urgent Guidance", url: "/graphic_violence_urgent_guidance" },
+    { name: "Graphic Violence Calibrations", url: "/graphic_violence_calibrations" },
+    { name: "Graphic Violence Updates", url: "/graphic_violence_updates" },
+
+    // HARASSMENT
+    { name: "Harassment KB", url: "/harassment-kb" },
+    { name: "Harassment QA Contact", url: "/harassment-qa-contact" },
+    { name: "Harassment Urgent Guidance", url: "/harassment-urgent-guidance" },
+    { name: "Harassment Calibrations", url: "/harassment-calibrations" },
+    { name: "Harassment Updates", url: "/harassment-updates" },
+
+    // HARMFUL & DANGEROUS
+    { name: "Harmful Dangerous KB", url: "/harmful_dangerous_kb" },
+    { name: "Harmful Dangerous QA Contact", url: "/harmful_dangerous_qa_contact" },
+    { name: "Harmful Dangerous Urgent Guidance", url: "/harmful_dangerous_urgent_guidance" },
+    { name: "Harmful Dangerous Calibrations", url: "/harmful_dangerous_calibrations" },
+    { name: "Harmful Dangerous Updates", url: "/harmful_dangerous_updates" },
+
+    // HATE SPEECH
+    { name: "Hate Speech KB", url: "/hate_speech_kb" },
+    { name: "Hate Speech QA Contact", url: "/hate_speech_qa_contact" },
+    { name: "Hate Speech Urgent Guidance", url: "/hate_speech_urgent_guidance" },
+    { name: "Hate Speech Calibrations", url: "/hate_speech_calibrations" },
+    { name: "Hate Speech Updates", url: "/hate_speech_updates" },
+
+    // SPAM
+    { name: "Spam KB", url: "/spam_kb" },
+    { name: "Spam QA Contact", url: "/spam_qa_contact" },
+    { name: "Spam Urgent Guidance", url: "/spam_urgent_guidance" },
+    { name: "Spam Calibrations", url: "/spam_calibrations" },
+    { name: "Spam Updates", url: "/spam_updates" }
+
+];
+
+const searchInput = document.querySelector('input[type="text"]');
+const resultsDiv = document.getElementById('search-results');
+
+searchInput.addEventListener('input', function() {
+
+    const query = this.value.toLowerCase();
+
+    resultsDiv.innerHTML = '';
+
+    if (query.length < 2) {
+        return;
+    }
+
+    const results = searchData.filter(item =>
+        item.name.toLowerCase().includes(query)
+    );
+
+    results.forEach(item => {
+
+        const link = document.createElement('a');
+
+        link.href = item.url;
+        link.textContent = item.name;
+
+        link.classList.add('search-result-item');
+
+        resultsDiv.appendChild(link);
+
+    });
+
+});
+
+</script>
 
 </body>
 </html>
