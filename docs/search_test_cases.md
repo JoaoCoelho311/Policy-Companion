@@ -1,80 +1,99 @@
-Search Test Cases
-TC-001
-Title
+# Search Test Cases
+
+---
+
+# TC-001
+
+## Title
+
 Search by Policy Name
 
-Input
-adult
+## Input
 
-Expected Result
-Adult KB
-Adult QA Contact
-Adult Urgent Guidance
-Adult Calibrations
-Adult Updates
+`adult`
 
-Status
+## Expected Result
 
-Passed
+- Adult KB
+- Adult QA Contact
+- Adult Urgent Guidance
+- Adult Calibrations
+- Adult Updates
 
+## Status
 
+✅ Passed
 
-TC-002
-Title
+---
+
+# TC-002
+
+## Title
+
 Search by Content Misinformation
 
-Input
-content
+## Input
 
-Expected Result
-Content Misinformation KB
-Content Misinformation QA Contact
-Content Misinformation Urgent Guidance
-Content Misinformation Calibrations
-Content Misinformation Updates
+`content`
 
-Status
+## Expected Result
 
-Passed
+- Content Misinformation KB
+- Content Misinformation QA Contact
+- Content Misinformation Urgent Guidance
+- Content Misinformation Calibrations
+- Content Misinformation Updates
 
+## Status
 
+✅ Passed
 
-TC-003
-Title
+---
+
+# TC-003
+
+## Title
+
 Search Relevance Ranking
 
-Input
-con
+## Input
 
-Current Result
-Search results are returned using the includes() matching method.
+`con`
 
-Expected Result
+## Current Result
+
+Search results are returned using the `includes()` matching method.
+
+## Expected Result
+
 Results should be ordered by relevance:
 
-Exact Match
-Starts With
-Contains
+1. Exact Match
+2. Starts With
+3. Contains
 
-Example
+## Example
 
-Input:
-con
+**Input**
 
-Expected priority:
+`con`
 
-Content Misinformation KB
-Content Misinformation QA Contact
-Content Misinformation Calibrations
-Circumvention KB
-Circumvention QA Contact
+**Expected Priority**
 
-Status
+- Content Misinformation KB
+- Content Misinformation QA Contact
+- Content Misinformation Calibrations
+- Circumvention KB
+- Circumvention QA Contact
 
-Open
+## Status
 
-Priority
+🚧 Open
+
+## Priority
+
 Low
 
-Target Version
+## Target Version
+
 v1.1
